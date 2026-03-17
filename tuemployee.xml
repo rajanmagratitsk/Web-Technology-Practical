@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TU>
+    <Employee>
+        <Post>Accountant</Post>
+        <Salary>40000</Salary>
+        <Gender>Female</Gender>
+        <Username>Hinata</Username>
+        <Password>Hinata1234</Password>
+    </Employee>
+
+    <Employee>
+        <Post>Professor</Post>
+        <Salary>45000</Salary>
+        <Gender>Male</Gender>
+        <Username>Saugat</Username>
+        <Password>Saugath481</Password>
+    </Employee>
+    <Employee>
+        <Post>Security Guard</Post>
+        <Salary>15000</Salary>
+        <Gender>Male</Gender>
+        <Username>Anuj</Username>
+        <Password>anan124</Password>
+    </Employee>
+</TU>
